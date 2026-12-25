@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f8f7f4;
+  color: #222;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 6%;
+  background: white;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  letter-spacing: 4px;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #222;
+}
+
+#cartBtn {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: #e9e2d5;
+}
+
+.hero h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  background: #222;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+section {
+  padding: 60px 6%;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.card .emoji {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.card button {
+  margin-top: 15px;
+  background: #c9a86a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+#about, #contact {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #222;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  nav {
+    display: none;
+  }
+  .hero h2 {
+    font-size: 32px;
+  }
+}
